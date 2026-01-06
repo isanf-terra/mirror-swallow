@@ -208,6 +208,7 @@ let package = Package(
             ],
             path: "Macros/SwallowMacros",
             swiftSettings: [
+                .enableExperimentalFeature("Macros"),
                 .swiftLanguageMode(.v5)
             ]
         ),
