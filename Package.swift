@@ -285,7 +285,7 @@ private func patchSwiftSyntaxDependency(in package: Package) {
         return location.contains("apple/swift-syntax.git") || location.contains("swiftlang/swift-syntax.git")
     }) {
         package.dependencies[swiftSyntaxIndex] = Package.Dependency.package(
-            url: "https://github.com/swift-precompiled/swift-syntax",
+            url: "https://github.com/swiftlang/swift-syntax.git",
             from: "600.0.0"
         )
     }
