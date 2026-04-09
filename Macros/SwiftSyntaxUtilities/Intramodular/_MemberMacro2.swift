@@ -18,23 +18,6 @@ public protocol _MemberMacro2: MemberMacro {
 
 // MARK: - Implementation
 
-#if compiler(>=6.1)
-extension _MemberMacro2 {
-    public static func expansion(
-        of node: AttributeSyntax,
-        providingMembersOf declaration: some DeclGroupSyntax,
-        conformingTo protocols: [TypeSyntax],
-        in context: some MacroExpansionContext
-    ) throws -> [DeclSyntax] {
-        return try _expansion(
-            of: node,
-            providingMembersOf: declaration,
-            conformingTo: protocols,
-            in: context
-        )
-    }
-}
-#else
 extension _MemberMacro2 {
     public static func expansion(
         of node: AttributeSyntax,
@@ -49,4 +32,3 @@ extension _MemberMacro2 {
         )
     }
 }
-#endif

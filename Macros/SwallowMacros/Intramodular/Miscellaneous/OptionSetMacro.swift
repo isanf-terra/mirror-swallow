@@ -8,11 +8,7 @@ import SwiftSyntaxBuilder
 import SwiftSyntaxMacros
 import SwiftSyntaxUtilities
 
-#if compiler(>=6.1)
-typealias GenericArgument = GenericArgumentSyntax.Argument
-#else
 typealias GenericArgument = TypeSyntax
-#endif
 
 public struct OptionSetMacro {
     /// Decodes the arguments to the macro expansion.
